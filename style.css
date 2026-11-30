@@ -173,11 +173,16 @@ button:hover {
 }
 
 .stats-page {
-
+    color: white;
+    font-family: Google Sans Code;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 24px;
 }
 
 .stats-heading h1 {
-
+    font-family: Montserrat;
+    margin-bottom: 8px;
 }
 
 .stats-heading p,
@@ -186,27 +191,45 @@ button:hover {
 }
 
 .personal-bests {
-
+    margin-top: 45px;
 }
 
 .stats-grid {
-
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 20px;
 }
-
+/*all colours are placeholders*/
 .duration-card-thingy {
-
+    padding: 24px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    background: #181818;
 }
 
 .duration-card-thingy h3 {
+    margin-top: 0;
+    margin-bottom: 24px;
+    font-size: 16px;
+    font-weight: 500;
+}
 
+.stat-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
 }
 
 .stat-row p {
-
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
 }
 
 @media (max-width: 600px) {
     .stats-grid {
-        
+        grid-template-columns: 1fr;
     }
 }
