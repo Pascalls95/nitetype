@@ -141,6 +141,12 @@ function startTimer() {
     }, 1000);
 }
 
+function savePersonalBests() {
+    if (totalKeystrokes === 0) return;
+
+    const storageKey = "nitetype-personal-bests";
+}
+
 function finishTest() {
     clearInterval(timerInterval);
     testFinished = true;
