@@ -171,3 +171,42 @@ button:hover {
     gap: 40px;
     margin: 35px auto;
 }
+
+.stats-page {
+
+}
+
+.stats-heading h1 {
+
+}
+
+.stats-heading p,
+.duration-card span {
+    color: white;
+}
+
+.personal-bests {
+
+}
+
+.stats-grid {
+
+}
+
+.duration-card-thingy {
+
+}
+
+.duration-card-thingy h3 {
+
+}
+
+.stat-row p {
+
+}
+
+@media (max-width: 600px) {
+    .stats-grid {
+        
+    }
+}
