@@ -161,6 +161,12 @@ function savePersonalBests() {
             accuracy: 0
         };
     }
+
+    if (currentWpm > personalBests[testDuration].wpm) {
+        personalBests[testDuration].wpm = currentWpm;
+    }
+
+    
 }
 
 function finishTest() {
