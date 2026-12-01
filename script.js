@@ -154,6 +154,13 @@ function savePersonalBests() {
     const currentAccuracy = Number(
         accuracyElement.textContent.replace("%", "")
     );
+
+    if (!personalBests[testDuration]) {
+        personalBests[testDuration] = {
+            wpm: 0,
+            accuracy: 0
+        };
+    }
 }
 
 function finishTest() {
