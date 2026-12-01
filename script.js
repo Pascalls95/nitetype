@@ -145,6 +145,15 @@ function savePersonalBests() {
     if (totalKeystrokes === 0) return;
 
     const storageKey = "nitetype-personal-bests";
+
+    const personalBests = JSON.parse(
+        localStorage.getItem(storageKey)
+    ) || {};
+
+    const currentWpm = Number(wpmElement.textContent);
+    const currentAccuracy = Number(
+        accuracyElement.textContent.replace("%", "")
+    );
 }
 
 function finishTest() {
