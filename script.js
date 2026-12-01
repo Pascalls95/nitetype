@@ -170,7 +170,10 @@ function savePersonalBests() {
         personalBests[testDuration].accuracy = currentAccuracy;
     }
 
-    
+    localStorage.setItem(
+        storageKey,
+        JSON.stringify(personalBests)
+    );
 }
 
 function finishTest() {
@@ -179,6 +182,7 @@ function finishTest() {
     timerElement.textContent = 0;
 
     updateStats();
+    savePersonalBests();
 
     finalWpmElement.textContent = wpmElement.textContent;
     finalAccuracyElement.textContent = accuracyElement.textContent;
