@@ -166,6 +166,10 @@ function savePersonalBests() {
         personalBests[testDuration].wpm = currentWpm;
     }
 
+    if (currentAccuracy > personalBests[testDuration].accuracy) {
+        personalBests[testDuration].accuracy = currentAccuracy;
+    }
+
     
 }
 
