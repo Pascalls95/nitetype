@@ -48,5 +48,19 @@ const songs = [
         Bad change
         It's a lot of bad changes they shipping, they shipping
         They shipping, they shipping, they shipping for me, yeah`
+    },
+    {
+        title: "The Real Vibe Coder",
+        artist: "Pascalls",
+        lyrics: `May I have your attention, please?
+        May I have your attention, please?
+        Will the real Vibe Coder please stand up?
+        I repeat
+        Will the real Vibe Coder please stand up?
+        We're gonna have a problem here`
     }
-]
+];
+
+const songList = document.getElementById("song-list");
+const lyricsTest = document.getElementById("lyrics-test");
+const lyricsResults = document.getElementById("lyrics-results");
