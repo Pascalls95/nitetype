@@ -28,5 +28,65 @@
             <a href="lyrics.html">keynote</a>
             <a href="stats.html">stats</a>            
         </nav>
+
+        <!--because im such a lyrical genius as you have witness from previous pages, i though to myself
+        'dam wouldnt it be great if i could express my genius to others and bring joy and enlightenment to all?'
+        thats when my genius brain came up with a genius idea. a typing mode where you type the lyrics to code parody
+        songs. one of them is even made by me (once again using my creative genius). please note that while a few songs
+        are about vibe coding and stuff, its purely for entertainment purposes-->
+        <main class="lyrics-page">
+
+            <section class="lyrics-heading">
+                <h2>keynote</h2>
+            </section>
+
+            <section class="lyrics-selection">
+                <p>select a track</p>
+                <div id="song-list">
+                    <!--the songs and stuff will go here-->
+                </div>
+            </section>
+
+            <section id="lyrics-test" hidden>
+                <div class="lyrics-info">
+                    <h2 id="song-title">song title</h2>
+                    <p id="song-artist">artist</p>
+                </div>
+
+                <div id="lyrics-container-thingy">
+                    <!--the actual lyrics and whatnot will appear here-->
+                </div>
+
+                <div class="lyrics-stats">
+                    <div>
+                        <p>wpm</p>
+                        <span id="lyrics-wpm">0</span>
+                    </div>
+                    <div>
+                        <p>accuracy</p>
+                        <span id="lyrics-accuracy">100%</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="lyrics-results" hidden>
+                <h2>track completed</h2>
+                <div class="final-stats">
+                    <div>
+                        <span>WPM</span>
+                        <p id="final-lyrics-wpm">0</p>
+                    </div>
+                
+                    <div>
+                        <span>Accuracy</span>
+                        <p id="final-lyrics-accuracy">100%</p>
+                    </div>
+                </div>
+
+                <button id="lyrics-restart-btn" type="button">
+                    <span class="fa fa-redo"></span> Type again
+                </button>
+            </section>
+        </main>
     </body>
 </html>
