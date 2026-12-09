@@ -1,0 +1,52 @@
+const songs = [
+    {
+        title: "Claude's Plan",
+        artist: "Jeff Guo",
+        lyrics: `And they shipping, they shipping, they shipping
+        They shipping, they shipping for me, yeah
+        Honestly, can't tell if it's a bubble to me
+        Tryna keep up with it, it's a struggle for me
+        LeetCode problems on my own are humbling me
+        Skimming through the PRs, "Fuck it, looks good to me"
+        Orchestration turned me to a team lead
+        After y'all are done, just commit it for me
+        Codex might be good, it's just not CC
+        Seeing everybody start to quit GPT
+        Claude's plan, Claude's plan
+        I start my day in plan mode (Plan mode)
+        I write lines, but not for code (Ayy, no)
+        I been here since 2.0 (.0 ayy)
+        Server down 'cause MCP (Yeah, wait)
+        Claude knows my API keys (Yeah, wait)
+        Make another .md (Yeah, wait)
+        But still
+        Bad change
+        It's a lot of bad changes they shipping, they shipping
+        They shipping, they shipping, they shipping for me, yeah
+        Bad change
+        It's a lot of ba changes they shipping, they shipping
+        They shipping, they shippin, they shipping for me, yeah
+        Ayy, ayy
+        She thinks I'm a real SWE, I tell her, "Only partly
+        I only code with Claude, and with Cursor, I'm sorry"
+        Claude plugins, realise that there's levels to prompting
+        Ultrathink when I see errors get daunting
+        And not only terminal two, but termianl three (Claude)
+        Actually five's better, said th OG
+        Imagine if I never switch from o3
+        Claude's plan, Claude's plan
+        I can't code shit on my own (Ayy, no)
+        Gotta watch context window (Window)
+        I been here since 2.0 (.0 ayy)
+        Server down 'cause MCP (Yeah, wait)
+        Claude knows my API keys (Yeah, wait)
+        Make another .md (Yeah, wait)
+        But still
+        Bad change
+        It's a lot of bad changes they shipping, they shipping
+        They shipping, they shipping, they shipping for me, yeah
+        Bad change
+        It's a lot of bad changes they shipping, they shipping
+        They shipping, they shipping, they shipping for me, yeah`
+    }
+]
