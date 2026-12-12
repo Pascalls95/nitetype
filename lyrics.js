@@ -124,5 +124,17 @@ function startLyricsTest(index) {
     updateLyricsStats();
 }
 
+function generateLyrics(lyrics) {
+    lyricsContainer.innerHTML = "";
 
+    for (const character of lyrics) {
+        const letter = document.createElement("span");
+
+        letter.classList.add("lyrics-letter");
+        letter.textContent = character;
+
+        lyricsContainer.appendChild(letter);
+    }
+    updateLyricsCursor();
+}
 displaySongs();
