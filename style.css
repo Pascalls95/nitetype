@@ -248,24 +248,33 @@ button:hover {
     color: white;
     background: none;
     border-radius: 5px;
-    padding: 20px;
+    padding: 22px;
     padding-left: 26px;
     padding-right: 40px;
     border: solid 2px rgb(147, 139, 139);
     cursor: pointer;
-    margin: auto 5px auto 5px;
+    margin: auto 5px 15px 5px;
     transition: 0.3s;
+    width: 400px;
 }
 
 .song-button:hover {
-    
+    transform: translateX(10px);
+    scale: 1.07;
+    font-weight: bolder;
 }
 
 .song-button .fa-compact-disc {
     opacity: 0;
-    transition: 0.2s;
+    transition: 0.15s;
 }
 
 .song-button:hover .fa-compact-disc {
     opacity: 1;
+}
+
+#song-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }

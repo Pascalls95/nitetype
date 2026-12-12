@@ -58,7 +58,12 @@ const songs = [
         I repeat
         Will the real Vibe Coder please stand up?
         We're gonna have a problem here`
-    }
+    },
+    {
+        title: "insert song here",
+        artist: "insert artist here",
+        lyrics: "insert lyrics here"
+    },
 ];
 
 const songList = document.getElementById("song-list");
