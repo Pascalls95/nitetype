@@ -69,6 +69,15 @@ const songs = [
 const songList = document.getElementById("song-list");
 const lyricsTest = document.getElementById("lyrics-test");
 const lyricsResults = document.getElementById("lyrics-results");
+const lyricsPlaceholder = document.getElementById("lyricsPlaceholder");
+const lyricsContainer = document.getElementById("lyrics-container-thingy");
+
+let selectedSongIndex = null;
+let currentPosition = 0;
+let correctCharacter= 0;
+let totalKeystrokes = 0;
+let startTime = null;
+let testFinished = false;
 
 function displaySongs() {
     songs.forEach((song, index) => {
@@ -88,13 +97,32 @@ function displaySongs() {
 }
 
 function startLyricsTest(index) {
+    selectedSongIndex = index;
+
     const selectedSong = songs[index];
+
+    currentPosition = 0;
+    correctCharacter = 0;
+    totalKeystrokes = 0;
+    startTime = null;
+    testFinished = false;
 
     document.getElementById("song-title").textContent = selectedSong.title;
     document.getElementById("song-artist").textContent = selectedSong.artist;
 
-    songList.hidden = true;
-    lyricsTest.hidden = false;
+
+    lyricsPlaceholder.hidden = true;
     lyricsResults.hidden = true;
+    lyricsTest.hidden = false;
+
+    document.querySelectorAll(".song-button").forEach((button, buttonIndex) => {
+        button.classList.toggle("selected", buttonIndex === index);
+    });
+
+    generateLyrics(selectedSong.lyrics);
+
+    updateLyricsStats();
 }
+
+
 displaySongs();
