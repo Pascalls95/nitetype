@@ -69,8 +69,11 @@ function displaySongs() {
     songs.forEach((song, index) => {
         const songButton = document.createElement("button");
 
-        songButton.textContent = song.title;
-        songButton.type = "button";
+        songButton.innerHTML = `
+            <span class="fa fa-compact-disc"></span>
+            ${song.title}`;
+        songButton.type = "button"; 
+        songButton.classList.add("song-button");
 
         songButton.addEventListener("click", () => {
             startLyricsTest(index);
