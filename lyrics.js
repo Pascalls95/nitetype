@@ -64,3 +64,18 @@ const songs = [
 const songList = document.getElementById("song-list");
 const lyricsTest = document.getElementById("lyrics-test");
 const lyricsResults = document.getElementById("lyrics-results");
+
+function displaySongs() {
+    songs.forEach((song, index) => {
+        const songButton = document.createElement("button");
+
+        songButton.textContent = song.title;
+        songButton.type = "button";
+
+        songButton.addEventListener("click", () => {
+            startLyricsTest(index);
+        });
+        songList.appendChild(songButton);
+    });
+}
+
