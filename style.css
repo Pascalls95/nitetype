@@ -262,6 +262,7 @@ button:hover {
     transform: translateX(10px);
     scale: 1.07;
     font-weight: bolder;
+    text-shadow: 0 -1.5px 5px white;
 }
 
 .song-button .fa-compact-disc {
