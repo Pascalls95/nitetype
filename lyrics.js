@@ -137,4 +137,18 @@ function generateLyrics(lyrics) {
     }
     updateLyricsCursor();
 }
+
+function updateLyricsCursor() {
+    const letters = lyricsContainer.querySelectorAll(".lyrics-letter");
+
+    lettersforEach(letter => {
+        letter.classList.remove("current");
+    });
+
+    if (letter[currentPosition]) {
+        letters[currentPosition].classList.add("current");
+    }
+}
+
+
 displaySongs();
