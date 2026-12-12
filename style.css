@@ -274,8 +274,31 @@ button:hover {
     opacity: 1;
 }
 
-#song-list {
+.lyrics-layout {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.lyrics-selection {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+}
+
+.lyrics-main {
+    min-width: 0;
+}
+
+#lyrics-container-thingy {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 2;
+    margin-top: 35px;
+}
+@media (max-width: 750px) {
+    .lyrics-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
 }

@@ -39,54 +39,65 @@
             <section class="lyrics-heading">
                 <h2>lyrics</h2>
             </section>
-
-            <section class="lyrics-selection">
-                <p>select a track</p>
-                <div id="song-list">
-                    <!--the songs and stuff will go here-->
-                </div>
-            </section>
-
-            <section id="lyrics-test" hidden>
-                <div class="lyrics-info">
-                    <h2 id="song-title">song title</h2>
-                    <p id="song-artist">artist</p>
-                </div>
-
-                <div id="lyrics-container-thingy">
-                    <!--the actual lyrics and whatnot will appear here-->
-                </div>
-
-                <div class="lyrics-stats">
-                    <div>
-                        <p>wpm</p>
-                        <span id="lyrics-wpm">0</span>
+            
+            <div class="lyrics-layout">
+                <section class="lyrics-selection">
+                    <p>select a track</p>
+                    <div id="song-list">
+                        <!--the songs and stuff will go here-->
                     </div>
-                    <div>
-                        <p>accuracy</p>
-                        <span id="lyrics-accuracy">100%</span>
-                    </div>
-                </div>
-            </section>
+                </section>
 
-            <section id="lyrics-results" hidden>
-                <h2>track completed</h2>
-                <div class="final-stats">
-                    <div>
-                        <span>WPM</span>
-                        <p id="final-lyrics-wpm">0</p>
-                    </div>
-                
-                    <div>
-                        <span>Accuracy</span>
-                        <p id="final-lyrics-accuracy">100%</p>
-                    </div>
-                </div>
+                <section class="lyrics-main">
 
-                <button id="lyrics-restart-btn" type="button">
-                    <span class="fa fa-redo"></span> Type again
-                </button>
-            </section>
+                    <div id="lyrics-placeholder">
+                        <h2>choose a track</h2>
+                        <p>select a song to start</p>
+                    </div>
+
+                    <section id="lyrics-test" hidden>
+                        <div class="lyrics-info">
+                            <h2 id="song-title">song title</h2>
+                            <p id="song-artist">artist</p>
+                        </div>
+                    
+                        <div id="lyrics-container-thingy">
+                            <!--the actual lyrics and whatnot will appear here-->
+                        </div>
+                    
+                        <div class="lyrics-stats">
+                            <div>
+                                <p>wpm</p>
+                                <span id="lyrics-wpm">0</span>
+                            </div>
+                            <div>
+                                <p>accuracy</p>
+                                <span id="lyrics-accuracy">100%</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section id="lyrics-results" hidden>
+                        <h2>track completed</h2>
+                        <div class="final-stats">
+                            <div>
+                                <span>WPM</span>
+                                <p id="final-lyrics-wpm">0</p>
+                            </div>
+                    
+                            <div>
+                                <span>Accuracy</span>
+                                <p id="final-lyrics-accuracy">100%</p>
+                            </div>
+                        </div>
+                    
+                        <button id="lyrics-restart-btn" type="button">
+                            <span class="fa fa-redo"></span> Type again
+                        </button>
+                    </section>
+                </section>
+            </div>
+           
         </main>
         <footer>
             <p>copyright © nitetype 2026</p>
