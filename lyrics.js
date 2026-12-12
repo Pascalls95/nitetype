@@ -79,3 +79,15 @@ function displaySongs() {
     });
 }
 
+function startLyricsTest(index) {
+    const selectedSong = songs[index];
+
+    document.getElementById("song-title").textContent = selectedSong.title;
+    document.getElementById("song-artist").textContent = selectedSong.artist;
+
+    songList.hidden = true;
+    lyricsTest.hidden = false;
+    lyricsResults.hidden = true;
+
+    displaySongs();
+}
