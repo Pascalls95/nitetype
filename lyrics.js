@@ -88,6 +88,5 @@ function startLyricsTest(index) {
     songList.hidden = true;
     lyricsTest.hidden = false;
     lyricsResults.hidden = true;
-
-    displaySongs();
 }
+displaySongs();
