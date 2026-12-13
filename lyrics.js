@@ -40,24 +40,24 @@ Gotta watch context window (Window)
 I been here since 2.0 (.0 ayy)
 Server down 'cause MCP (Yeah, wait)
 Claude knows my API keys (Yeah, wait)
- Make another .md (Yeah, wait)
- But still
- Bad change
- It's a lot of bad changes they shipping, they shipping
- They shipping, they shipping, they shipping for me, yeah
- Bad change
- It's a lot of bad changes they shipping, they shipping
- They shipping, they shipping, they shipping for me, yeah`
+Make another .md (Yeah, wait)
+But still
+Bad change
+It's a lot of bad changes they shipping, they shipping
+They shipping, they shipping, they shipping for me, yeah
+Bad change
+It's a lot of bad changes they shipping, they shipping
+They shipping, they shipping, they shipping for me, yeah`
     },
     {
         title: "The Real Vibe Coder",
         artist: "Pascalls",
         lyrics: `May I have your attention, please?
-        May I have your attention, please?
-        Will the real Vibe Coder please stand up?
-        I repeat
-        Will the real Vibe Coder please stand up?
-        We're gonna have a problem here`
+May I have your attention, please?
+Will the real Vibe Coder please stand up?
+I repeat
+Will the real Vibe Coder please stand up?
+We're gonna have a problem here`
     },
     {
         title: "insert song here",
@@ -78,6 +78,10 @@ let correctCharacters= 0;
 let totalKeystrokes = 0;
 let startTime = null;
 let testFinished = false;
+let score = 0;
+let combo = 0;
+let highestCombo = 0;
+let multiplier = 1;
 
 function displaySongs() {
     songs.forEach((song, index) => {
