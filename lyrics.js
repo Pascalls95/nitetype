@@ -236,8 +236,22 @@ document.addEventListener("keydown", function(event) {
     if (event.key === expectedLetter.textContent) {
         expectedLetter.classList.add("correct");
         correctCharacters++;
+        combo++;
+        score += 100 * multiplier;
+
+        if (combo > highestCombo) {
+            highestCombo = combo;
+        }
+
+        if (combo % 25 === 0 && multiplier < 4) {
+            multiplier++;
+        }
+
     } else {
         expectedLetter.classList.add("incorrect");
+
+        combo = 0;
+        multiplier = 1;
     }
 
     currentPosition++;
