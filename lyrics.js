@@ -167,5 +167,16 @@ function updateLyricsStats() {
     document.getElementById("lyrics-accuracy").textContent = accuracy + "%";
 }
 
+function finishLyricsTest() {
+    testFinished = true;
 
+    document.getElementById("final-lyrics-wpm").textContent = 
+        document.getElementById("lyrics-wpm").textContent;
+
+    document.getElementById("final-lyrics-accuracy").textContent = 
+        document.getElementById("lyrics-accuracy").textContent;
+
+    lyricsTest.hidden = true;
+    lyricsResults.hidden = false;
+}
 displaySongs();
