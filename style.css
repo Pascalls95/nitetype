@@ -320,3 +320,7 @@ button:hover {
     height: 100%;
     background-color: white;
 }
+
+.lyrics-stats span {
+    color: white;
+}
