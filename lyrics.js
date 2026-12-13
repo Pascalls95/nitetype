@@ -71,6 +71,8 @@ const lyricsTest = document.getElementById("lyrics-test");
 const lyricsResults = document.getElementById("lyrics-results");
 const lyricsPlaceholder = document.getElementById("lyrics-placeholder");
 const lyricsContainer = document.getElementById("lyrics-container-thingy");
+const lyricsScore = document.getElementById("lyrics-score");
+const lyricsCombo = document.getElementById("lyrics-combo");
 
 let selectedSongIndex = null;
 let currentPosition = 0;
