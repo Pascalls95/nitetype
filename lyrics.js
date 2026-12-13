@@ -235,5 +235,11 @@ document.addEventListner("keydown", function(event) {
 
     updateLyricsCursor();
     updateLyricsStats();
-})
+
+    if (currentPosition === letters.length) {
+        finishLyricsTest();
+    }
+});
+
+
 displaySongs();
