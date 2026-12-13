@@ -302,3 +302,21 @@ button:hover {
         gap: 30px;
     }
 }
+
+#lyrics-container-thingy {
+    color: rgb(186, 180, 180);
+}
+
+.lyrics-letter.current {
+    position: relative;
+}
+
+.lyrics-letter.current::before {
+    content: "";
+    position: absolute;
+    left: -2px;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background-color: white;
+}
