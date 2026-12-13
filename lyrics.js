@@ -150,5 +150,22 @@ function updateLyricsCursor() {
     }
 }
 
+function updateLyricsStats() {
+    const elapsedTime = startTime
+    ? (Date.now() - startTime) / 1000 / 60
+    : 0;
+
+    const wpm = elapsedTime > 0
+    ? Math.round((correctCharacters / 5) / elapsedTime)
+    :0;
+
+    const accuracy = totalKeystroke > 0
+    ? Math.round((correctCharacters / totalKeystrokes) * 100)
+    :100;
+
+    document.getElementById("lyrics-wpm").textContent = wpm;
+    document.getElementById("lyrics-accuracy").textContent = accuracy + "%";
+}
+
 
 displaySongs();
