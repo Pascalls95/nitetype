@@ -179,4 +179,35 @@ function finishLyricsTest() {
     lyricsTest.hidden = true;
     lyricsResults.hidden = false;
 }
+
+document.addEventListner("keydown", function(event) {
+    if (selectedSongIndex === null || testFinished) return;
+
+    if (lyricsTest.hidden) return;
+
+    const letters = lyricsContainer.querySelectorAll(".lyrics-letters");
+
+    if (event.key === "Backspace") {
+        event.preventDefault();
+
+        if (currentPosition > 0) {
+            currentPosition--;
+
+            const previousLetter = letters[currentPosition];
+
+            if (previousLetter.classList.contains("correct")) {
+                correctCharacters--;
+                totalKeystrokes--;
+            } else if (previousLetter.classList.contains("incorrect")) {
+                totalKeystrokes--;
+            }
+
+            previousLetter.classList.remove("correct", "incorrect");
+
+            updateLyricsCursor();
+            updateLyricsStats();
+        }
+        return;
+    }
+})
 displaySongs();
