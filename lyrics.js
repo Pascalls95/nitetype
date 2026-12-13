@@ -171,6 +171,9 @@ function updateLyricsStats() {
 
     document.getElementById("lyrics-wpm").textContent = wpm;
     document.getElementById("lyrics-accuracy").textContent = accuracy + "%";
+
+    lyricsScore.textContent = score.toLocaleString();
+    lyricsCombo.textContent = combo;
 }
 
 function finishLyricsTest() {
