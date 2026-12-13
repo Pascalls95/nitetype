@@ -241,5 +241,10 @@ document.addEventListner("keydown", function(event) {
     }
 });
 
+document.getElementById("lyrics-restart-btn").addEventListener("click", () => {
+    if (selectedSongIndex !== nul) {
+        startLyricsTest(selectedSongIndex);
+    }
+});
 
 displaySongs();
