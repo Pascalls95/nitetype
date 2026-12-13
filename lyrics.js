@@ -209,5 +209,31 @@ document.addEventListner("keydown", function(event) {
         }
         return;
     }
+
+    if (event.key.length !== 1) return;
+
+    event.preventDefault();
+
+    if (startTime === null) {
+        startTime = Date.now();
+    }
+
+    const expectedLetter = letters[currentPosition];
+
+    if (!expectedLetter) return;
+
+    totalKeystrokes++;
+
+    if (event.key === expectedLetter.textContent) {
+        expectedLetter.classList.add("correct");
+        correctCharacters++;
+    } else {
+        expectedLetter.classList.add("incorrect");
+    }
+
+    currentPosition++;
+
+    updateLyricsCursor();
+    updateLyricsStats();
 })
 displaySongs();
