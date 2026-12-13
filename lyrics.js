@@ -112,6 +112,10 @@ function startLyricsTest(index) {
     totalKeystrokes = 0;
     startTime = null;
     testFinished = false;
+    score = 0;
+    combo = 0;
+    highestCombo = 0;
+    multiplier = 0;
 
     document.getElementById("song-title").textContent = selectedSong.title;
     document.getElementById("song-artist").textContent = selectedSong.artist;
