@@ -69,12 +69,12 @@ const songs = [
 const songList = document.getElementById("song-list");
 const lyricsTest = document.getElementById("lyrics-test");
 const lyricsResults = document.getElementById("lyrics-results");
-const lyricsPlaceholder = document.getElementById("lyricsPlaceholder");
+const lyricsPlaceholder = document.getElementById("lyrics-placeholder");
 const lyricsContainer = document.getElementById("lyrics-container-thingy");
 
 let selectedSongIndex = null;
 let currentPosition = 0;
-let correctCharacter= 0;
+let correctCharacters= 0;
 let totalKeystrokes = 0;
 let startTime = null;
 let testFinished = false;
@@ -141,11 +141,11 @@ function generateLyrics(lyrics) {
 function updateLyricsCursor() {
     const letters = lyricsContainer.querySelectorAll(".lyrics-letter");
 
-    lettersforEach(letter => {
+    letters.forEach(letter => {
         letter.classList.remove("current");
     });
 
-    if (letter[currentPosition]) {
+    if (letters[currentPosition]) {
         letters[currentPosition].classList.add("current");
     }
 }
@@ -159,7 +159,7 @@ function updateLyricsStats() {
     ? Math.round((correctCharacters / 5) / elapsedTime)
     :0;
 
-    const accuracy = totalKeystroke > 0
+    const accuracy = totalKeystrokes > 0
     ? Math.round((correctCharacters / totalKeystrokes) * 100)
     :100;
 
@@ -180,12 +180,12 @@ function finishLyricsTest() {
     lyricsResults.hidden = false;
 }
 
-document.addEventListner("keydown", function(event) {
+document.addEventListener("keydown", function(event) {
     if (selectedSongIndex === null || testFinished) return;
 
     if (lyricsTest.hidden) return;
 
-    const letters = lyricsContainer.querySelectorAll(".lyrics-letters");
+    const letters = lyricsContainer.querySelectorAll(".lyrics-letter");
 
     if (event.key === "Backspace") {
         event.preventDefault();
@@ -242,7 +242,7 @@ document.addEventListner("keydown", function(event) {
 });
 
 document.getElementById("lyrics-restart-btn").addEventListener("click", () => {
-    if (selectedSongIndex !== nul) {
+    if (selectedSongIndex !== null) {
         startLyricsTest(selectedSongIndex);
     }
 });
