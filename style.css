@@ -299,7 +299,10 @@ button:hover {
 @media (max-width: 750px) {
     .lyrics-layout {
         grid-template-columns: 1fr;
-        gap: 30px;
+    }
+    .lyrics-stats {
+        flex-direction: row;
+        flex-wrap: wrap;
     }
 }
 
@@ -323,4 +326,17 @@ button:hover {
 
 .lyrics-stats span {
     color: white;
+}
+
+.lyrics-game-layout {
+    display: grid;
+    grid-template-columns: 1fr 180px;
+    gap: 40px;
+    align-items: start;
+}
+
+.lyrics-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
