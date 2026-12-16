@@ -193,6 +193,10 @@ function finishLyricsTest() {
     lyricsResults.hidden = false;
 }
 
+function updateMultiplier() {
+    multiplier = Math.min(4, Math.floor(combo / 25) + 1);
+}
+
 document.addEventListener("keydown", function(event) {
     if (selectedSongIndex === null || testFinished) return;
 
@@ -211,8 +215,13 @@ document.addEventListener("keydown", function(event) {
             if (previousLetter.classList.contains("correct")) {
                 correctCharacters--;
                 totalKeystrokes--;
+                combo = Math.max(0, combo -1);
+                score = Math.max(0, score - (100 * multiplier));
+                updateMultiplier();
             } else if (previousLetter.classList.contains("incorrect")) {
                 totalKeystrokes--;
+                combo = 0;
+                updateMultiplier();
             }
 
             previousLetter.classList.remove("correct", "incorrect");
@@ -247,15 +256,14 @@ document.addEventListener("keydown", function(event) {
             highestCombo = combo;
         }
 
-        if (combo % 25 === 0 && multiplier < 4) {
-            multiplier++;
-        }
+        updateMultiplier();
 
     } else {
         expectedLetter.classList.add("incorrect");
 
         combo = 0;
-        multiplier = 1;
+
+        updateMultiplier();
     }
 
     currentPosition++;
